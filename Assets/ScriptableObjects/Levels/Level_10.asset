@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d364b4a489da82f4c9f6393afd6a2cfd, type: 3}
+  m_Name: Level_10
+  m_EditorClassIdentifier: Assembly-CSharp::Match3.ScriptableObjects.LevelData
+  levelNumber: 10
+  levelName: Level 10
+  boardConfig: {fileID: 11400000, guid: 6c600694e7daaf8438a8402635bac91c, type: 2}
+  totalMoves: 23
+  targetScore: 12000
+  oneStarScore: 12000
+  twoStarScore: 18000
+  threeStarScore: 24000
